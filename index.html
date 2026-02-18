@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Validação</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo-form">Validador de Números</h1>
+        <form id="form-desafio">
+            <input type="number" id="campo-a" placeholder="Valor A" required>
+            <input type="number" id="campo-b" placeholder="Valor B" required>
+            <button type="submit" id="btn-enviar">Comparar</button>
+        </form>
+        
+        <div id="mensagem-sucesso" class="mensagem sucesso">Boa! B é maior que A.</div>
+        <div id="mensagem-erro" class="mensagem erro">Erro: B deve ser maior que A.</div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
